@@ -1,0 +1,74 @@
+{
+  "name": "example_motion_arm_mission",
+  "steps": [
+    {
+      "type": "arm_pose",
+      "name": "arm home",
+      "pose": {
+        "s1": 82,
+        "s2": 2,
+        "s3": 180,
+        "s4": 86,
+        "s5": 90
+      }
+    },
+    {
+      "type": "drive_mm",
+      "name": "approach preset position",
+      "distance_mm": 500,
+      "pwm": 60,
+      "timeout_s": 12
+    },
+    {
+      "type": "arm_pose",
+      "name": "move to pickup pose",
+      "pose": {
+        "s1": 82,
+        "s2": 70,
+        "s3": 150,
+        "s4": 95,
+        "s5": 90
+      }
+    },
+    {
+      "type": "wait_ms",
+      "duration_ms": 500
+    },
+    {
+      "type": "arm_pose",
+      "name": "close gripper",
+      "pose": {
+        "s5": 35
+      }
+    },
+    {
+      "type": "wait_ms",
+      "duration_ms": 1000
+    },
+    {
+      "type": "arm_pose",
+      "name": "lift object",
+      "pose": {
+        "s1": 82,
+        "s2": 2,
+        "s3": 150,
+        "s4": 100,
+        "s5": 35
+      }
+    },
+    {
+      "type": "wait_ms",
+      "duration_ms": 1000
+    },
+    {
+      "type": "arm_pose",
+      "name": "release gripper",
+      "pose": {
+        "s5": 90
+      }
+    },
+    {
+      "type": "stop"
+    }
+  ]
+}

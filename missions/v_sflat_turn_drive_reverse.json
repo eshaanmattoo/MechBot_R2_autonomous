@@ -1,0 +1,66 @@
+{
+  "name": "v_sflat_turn_drive_reverse",
+  "steps": [
+    {
+      "type": "arm_pose",
+      "name": "start in v shape",
+      "pose": {
+        "fl": 0,
+        "fr": 175,
+        "bl": 180,
+        "br": 0
+      }
+    },
+    {
+      "type": "wait_ms",
+      "name": "hold v shape",
+      "duration_ms": 3000
+    },
+    {
+      "type": "arm_pose",
+      "name": "move to semi-flat",
+      "pose": {
+        "fl": 35,
+        "fr": 140,
+        "bl": 150,
+        "br": 30
+      }
+    },
+    {
+      "type": "turn_deg",
+      "name": "turn left 30 degrees",
+      "angle_deg": -30,
+      "pwm": 60,
+      "timeout_s": 6
+    },
+    {
+      "type": "drive_mm",
+      "name": "move forward 150 mm",
+      "distance_mm": 150,
+      "pwm": 60,
+      "coast_mm": 90,
+      "settle_s": 1.0,
+      "timeout_s": 6
+    },
+    {
+      "type": "turn_deg",
+      "name": "rotate back 30 degrees",
+      "angle_deg": 30,
+      "pwm": 60,
+      "timeout_s": 6
+    },
+    {
+      "type": "drive_mm",
+      "name": "reverse back 200 mm",
+      "distance_mm": -130,
+      "pwm": 60,
+      "coast_mm": 90,
+      "settle_s": 1.0,
+      "timeout_s": 6
+    },
+    {
+      "type": "stop",
+      "name": "stop"
+    }
+  ]
+}

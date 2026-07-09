@@ -1,0 +1,57 @@
+{
+  "name": "fixed_v_sflat_turn_drive_reverse",
+  "steps": [
+    {
+      "type": "flipper_pose",
+      "name": "start in v shape",
+      "pose": "v"
+    },
+    {
+      "type": "wait_ms",
+      "name": "hold v shape",
+      "duration_ms": 3000
+    },
+    {
+      "type": "flipper_pose",
+      "name": "move to semi-flat",
+      "pose": "sflat"
+    },
+    {
+      "type": "wait_ms",
+      "name": "let flippers settle",
+      "duration_ms": 1200
+    },
+    {
+      "type": "turn_time",
+      "name": "open-loop turn left",
+      "direction": "left",
+      "pwm": 60,
+      "duration_ms": 650
+    },
+    {
+      "type": "drive_time",
+      "name": "open-loop forward",
+      "motion": "forward",
+      "pwm": 60,
+      "duration_ms": 900
+    },
+    {
+      "type": "turn_time",
+      "name": "open-loop turn right",
+      "direction": "right",
+      "pwm": 60,
+      "duration_ms": 650
+    },
+    {
+      "type": "drive_time",
+      "name": "open-loop reverse",
+      "motion": "reverse",
+      "pwm": 60,
+      "duration_ms": 1100
+    },
+    {
+      "type": "stop",
+      "name": "stop"
+    }
+  ]
+}

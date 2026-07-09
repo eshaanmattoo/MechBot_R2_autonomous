@@ -1,0 +1,83 @@
+{
+  "name": "route_test_square_500mm",
+  "steps": [
+    {
+      "type": "flipper_pose",
+      "name": "set flippers for driving",
+      "pose": "flat"
+    },
+    {
+      "type": "wait_ms",
+      "name": "let flippers settle",
+      "duration_ms": 1000
+    },
+    {
+      "type": "drive_mm",
+      "name": "side 1",
+      "distance_mm": 500,
+      "pwm": 60,
+      "coast_mm": 90,
+      "settle_s": 1.0,
+      "timeout_s": 10
+    },
+    {
+      "type": "turn_deg",
+      "name": "corner 1",
+      "angle_deg": 90,
+      "pwm": 60,
+      "timeout_s": 8
+    },
+    {
+      "type": "drive_mm",
+      "name": "side 2",
+      "distance_mm": 500,
+      "pwm": 60,
+      "coast_mm": 90,
+      "settle_s": 1.0,
+      "timeout_s": 10
+    },
+    {
+      "type": "turn_deg",
+      "name": "corner 2",
+      "angle_deg": 90,
+      "pwm": 60,
+      "timeout_s": 8
+    },
+    {
+      "type": "drive_mm",
+      "name": "side 3",
+      "distance_mm": 500,
+      "pwm": 60,
+      "coast_mm": 90,
+      "settle_s": 1.0,
+      "timeout_s": 10
+    },
+    {
+      "type": "turn_deg",
+      "name": "corner 3",
+      "angle_deg": 90,
+      "pwm": 60,
+      "timeout_s": 8
+    },
+    {
+      "type": "drive_mm",
+      "name": "side 4",
+      "distance_mm": 500,
+      "pwm": 60,
+      "coast_mm": 90,
+      "settle_s": 1.0,
+      "timeout_s": 10
+    },
+    {
+      "type": "turn_deg",
+      "name": "return heading",
+      "angle_deg": 90,
+      "pwm": 60,
+      "timeout_s": 8
+    },
+    {
+      "type": "stop",
+      "name": "stop"
+    }
+  ]
+}

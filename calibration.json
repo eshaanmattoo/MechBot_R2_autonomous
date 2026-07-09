@@ -1,0 +1,18 @@
+{
+  "ticks_per_mm": 1.235,
+  "base_pwm": 60,
+  "turn_pwm": 60,
+  "min_active_pwm": 60,
+  "heading_kp": 2.0,
+  "heading_sign": 1,
+  "max_heading_correction": 30,
+  "distance_tolerance_mm": 5.0,
+  "drive_coast_compensation_mm": 0.0,
+  "heading_tolerance_deg": 1.5,
+  "turn_positive_left": true,
+  "servo_deg_per_sec": 50.0,
+  "servo_min_wait_s": 0.4,
+  "sensor_timeout_s": 0.5,
+  "calibration_settle_s": 1.0,
+  "drive_settle_s": 1.0
+}
